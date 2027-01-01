@@ -64,7 +64,7 @@
     "marked-emoji": "3.0.0",
     "marked-highlight": "2.2.4",
     "mermaid": "12.4.0",
-    "nodemon": "3.1.14",
+    "nodemon": "3.1.15",
     "typescript": "7.0.2",
     "vitest": "4.1.12"
   },
